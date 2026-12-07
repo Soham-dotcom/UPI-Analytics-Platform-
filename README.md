@@ -1,6 +1,6 @@
 # UPI Analytics Platform
 
-**Original Streamlit deployment:** https://upi-analytics.streamlit.app/
+**Original Streamlit deployment:** https://upianalytics.streamlit.app/
 
 > **Note:** This app is hosted on Streamlit's free tier. If you see a screen saying _"This app has gone to sleep"_, it's not broken — just click the button to wake it up. Free hosting sleeps inactive apps to save resources for the open-source community. It'll be back in ~30 seconds!
 
