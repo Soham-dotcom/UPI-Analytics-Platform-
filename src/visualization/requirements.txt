@@ -1,6 +1,6 @@
 # Streamlit Community Cloud uses this file next to app.py.
 # The full data pipeline uses the repository-root requirements.txt.
-streamlit==1.51.0
+streamlit==1.52.0
 plotly==6.3.0
 pandas==2.3.3
 numpy==2.3.5
