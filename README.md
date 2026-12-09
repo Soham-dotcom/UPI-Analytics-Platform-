@@ -20,9 +20,6 @@ The pipeline processes 235+ billion transactions worth 345+ trillion INR, spanni
 
 Three independent, publicly available data sources are used. Each covers a different aspect of UPI.
 
-The enriched combined dataset is also available on Hugging Face:  
-[`prasad-gade05/india-upi-ecosystem-2018-2025`](https://huggingface.co/datasets/prasad-gade05/india-upi-ecosystem-2018-2025)
-
 Hugging Face dataset card content used for publishing is available in this repository at:  
 [`DatasetReadme.md`](DatasetReadme.md)
 
